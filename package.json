@@ -1,0 +1,22 @@
+{
+  "name": "tokio-ultimate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bot modular para WhatsApp (Cloud API)",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "dev": "node --watch --env-file=.env src/index.js",
+    "test": "jest --passWithNoTests"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
